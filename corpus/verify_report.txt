@@ -1,0 +1,6 @@
+A. corpus JSON vs fresh ccifellowship.org HTML: 32/32 match; mismatches: []
+B. corpus markdown vs fresh HTML: 32/32 match; mismatches: []
+C. /workspace/ld37/ld37-sermon-content.md: library verbatim blocks 32/32 match fresh HTML; mismatches: []
+   referenced ids missing from library: []
+   body passages (>= 12 chars) identical to confessional text: 0 []
+   secret strings found: []
